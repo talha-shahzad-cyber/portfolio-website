@@ -566,3 +566,23 @@ main > .section:nth-of-type(even) {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Project evidence styling */
+
+.project-card strong {
+  color: var(--text);
+  font-weight: 700;
+}
+
+.project-card p {
+  overflow-wrap: anywhere;
+}
+
+.project-card a {
+  overflow-wrap: anywhere;
+}
+
+.project-card a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 5px;
+}

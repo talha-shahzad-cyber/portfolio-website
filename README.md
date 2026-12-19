@@ -90,17 +90,29 @@ information, credentials or unauthorised testing data.
 
 ## Deployment
 
-Hosting platform: GitHub Pages (planned).
+This portfolio is hosted using GitHub Pages.
 
-The published website address will be added after
-deployment has been verified.
+**Live website:**
+https://talha-shahzad-cyber.github.io/portfolio-website/
+
+Deployment configuration:
+- Source: Deploy from a branch
+- Branch: main
+- Folder: / (root)
+
+Updates pushed to the main branch are
+automatically published through GitHub Pages.
 
 ## Development Status
 
-The core website has been implemented.
+Core portfolio website completed and deployed.
 
-Final quality assurance and deployment verification
-are in progress.
+The website is now in ongoing maintenance
+and enhancement.
+
+Future improvements will include additional
+verified technical projects, academic achievements,
+certifications and professional development updates.
 
 ## Professional Profiles
 

@@ -1,28 +1,117 @@
-# Portfolio Website
 
-## Status
-In progress
+# Talha Shahzad | Cyber Security Portfolio
 
 ## Overview
-This is my personal portfolio website for cybersecurity placement applications.
 
-## Purpose
-The website will present my education, skills, projects, GitHub work, LinkedIn profile, CV and contact details.
+A responsive personal portfolio website developed to
+showcase my education, technical learning, projects
+and professional experience.
 
-## Planned sections
-- About me
-- Skills
-- Projects
-- Education
-- Certifications
-- CV
-- Contact
+I am a BSc (Hons) Cyber Security undergraduate at
+Manchester Metropolitan University, preparing for
+a 2027/28 industrial placement.
 
-## Tools and technologies
-- HTML/CSS/JavaScript or React
+## Website Features
+
+- Responsive desktop, tablet and mobile design
+- Professional dark theme
+- Education and technical skills
+- Academic and personal project showcase
+- Professional experience and achievements
+- Downloadable CV
+- GitHub and LinkedIn profile integration
+- Personalised profile QR codes
+- Accessibility-conscious HTML and CSS
+
+## Technologies
+
+- HTML5
+- CSS3
+- Git
 - GitHub
-- VS Code
-- GitHub Pages or another hosting platform
+- Visual Studio Code
 
-## Goal
-To create a professional online portfolio that supports applications for cyber security placements, SOC analyst roles, digital forensics placements, GRC roles and secure software roles.
+The website is deliberately built without a
+JavaScript framework or backend.
+
+## Repository Structure
+
+portfolio-website/
+  index.html
+  styles.css
+  README.md
+  .gitignore
+  assets/
+    github-qr.png
+    linkedin-qr.png
+    Talha-Shahzad-CV.pdf
+
+## Running Locally
+
+1. Clone the repository:
+
+   git clone https://github.com/talha-shahzad-cyber/portfolio-website.git
+
+2. Open the portfolio-website folder in VS Code.
+
+3. Open index.html in a browser.
+
+No package installation or build step is required.
+
+## Technical Projects
+
+The website links to selected technical repositories,
+including a Python security log-analysis project
+and a SQL security audit database project.
+
+Project development statuses are identified on the
+website. Unfinished projects are not presented as
+completed implementations.
+
+## Accessibility
+
+The website uses semantic HTML, labelled sections,
+visible keyboard focus indicators, descriptive
+alternative text and responsive layouts.
+
+Reduced-motion preferences are supported through CSS.
+
+Accessibility and browser testing are reviewed
+before deployment.
+
+## Privacy and Security
+
+The website is a static portfolio.
+
+No backend, login system or visitor database is used.
+
+Technical examples must not include confidential
+information, credentials or unauthorised testing data.
+
+## Deployment
+
+Hosting platform: GitHub Pages (planned).
+
+The published website address will be added after
+deployment has been verified.
+
+## Development Status
+
+The core website has been implemented.
+
+Final quality assurance and deployment verification
+are in progress.
+
+## Professional Profiles
+
+GitHub:
+https://github.com/talha-shahzad-cyber
+
+LinkedIn:
+https://www.linkedin.com/in/talhashahzadcybersecurity/
+
+## Author
+
+Talha Shahzad
+BSc (Hons) Cyber Security
+Manchester Metropolitan University
